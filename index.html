@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Buku Tamu TU</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Buku Tamu Tata Usaha</h2>
+    <p class="subtitle">Login untuk melanjutkan</p>
+
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Masukkan Email Anda" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Kata Sandi</label>
+        <input type="password" id="password" placeholder="Masukkan kata sandi" required />
+      </div>
+
+      <button type="submit">Masuk</button>
+      <p id="error-msg" class="error"></p>
+    </form>
+
+    <div class="extra-links">
+      <a href="lupa-password.html">Lupa Password?</a>
+      <a href="daftar.html">Belum punya akun? Daftar</a>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
